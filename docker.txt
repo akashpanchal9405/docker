@@ -1,0 +1,3 @@
+## what is docker
+1. docker is an open platform for developing,shipping and running application.
+2. docker is a platform which packages an application and all it's dependencies together into the form of containers.
